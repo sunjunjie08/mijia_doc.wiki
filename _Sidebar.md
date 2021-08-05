@@ -1,6 +1,6 @@
 ## Home
-* [首页(Home)](/home.md)
-* [入网)](/新手入门/1入网/1入网-新手入门.md)
+* [首页(Home)](https://github.com/sunjunjie08/mijia_doc.wiki.git/home.md)
+* [入网)](https://github.com/sunjunjie08/mijia_doc.wiki.git/新手入门/1入网/1入网-新手入门.md)
 
 
 ## OTA
